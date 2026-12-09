@@ -21,8 +21,14 @@ ProjetoPokeApi/
 ├── logo.png # Identidade visual do portal
 └── equipe/ # Fotos dos 5 integrantes
 
+
+Tecnologias Utilizadas:
+
+HTML5, CSS3, JavaScript, Fetch API, JSON & Git e GitHub.
+
+
 Requisitos:
- 
+
 1. Requisitos Funcionais
 - O sistema deverá possuir uma página inicial com apresentação
 do projeto;
