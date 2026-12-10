@@ -159,7 +159,7 @@ async function preencherCardComPokemon(card, nomeOuId) {
 }
 
 /**
- * Orquestra o carregamento de todos os cards da página atual:
+ * Carregamento de todos os cards da página atual:
  * descobre o tipo, exibe estado de carregamento, sorteia Pokémon e preenche em paralelo.
  */
 async function carregarTipoAleatorio() {
@@ -196,4 +196,17 @@ async function carregarTipoAleatorio() {
 // Dispara o carregamento assim que o DOM da página estiver pronto
 document.addEventListener("DOMContentLoaded", () => {
     carregarTipoAleatorio();
+
+    const btnAtualizar = document.getElementById("btn-atualizar");
+    if (btnAtualizar) {
+        btnAtualizar.addEventListener("click", async () => {
+            btnAtualizar.disabled = true;
+            btnAtualizar.textContent = "Carregando...";
+
+            await carregarTipoAleatorio();
+
+            btnAtualizar.disabled = false;
+            btnAtualizar.textContent = "↻ Novos Pokémon";
+        });
+    }
 });
