@@ -118,17 +118,17 @@ body {
     }
 
     .logo-area {
-        gap: 15px;
+        gap: 10px;
     }
 
     .menu-area {
         align-items: center;
-        width: 100%;
+        width: 75%;
     }
 
     .botoes {
         margin-top: 5px;
-        width: 100%;
+        width: 75%;
         justify-content: center;
     }
 }
