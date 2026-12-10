@@ -1,26 +1,6 @@
 # ProjetoPokeApi
 
 O Projeto PokeApi realizado pelo Grupo "Nexus" do Senai, é um projeto de conclusão de semestre realizado a fim de testar a capacidade dos alunos em consumo de APIs, funções assincronas,rotas e outros. Utilizando da PokeApi,uma API que contém diversas informações sobre diversos tipos de Pokemons. 
-O Objetivo do grupo é realizar um site responsivo com a seguinte estrutura:
-
-ProjetoPokeApi/
-├── index.html # Apresentação do portal & Menu
-├── equipe.html # Página da Equipe 
-├── paginas/ # 4 Páginas dos tipos selecionados
-│ ├── fogo.html # Cartas dos pokemons do tipo Fogo
-│ ├── agua.html # Cartas dos pokemons do tipo Água
-│ ├── eletrico.html # Cartas dos pokemons do tipo Eletrico
-│ └── grama.html # Cartas dos pokemons do tipo Grama
-├── css/
-│ ├── global.css # Reset, Navbar, Footer e Grid
-│ ├── cards.css # Estilo das cartas estilo TCG
-│ └── temas.css # Paleta visual por elemento
-├── js/
-│ └── api.js # Consumo assíncrono (Fetch)
-└── img/
-├── logo.png # Identidade visual do portal
-└── equipe/ # Fotos dos 5 integrantes
-
 
 Tecnologias Utilizadas:
 
